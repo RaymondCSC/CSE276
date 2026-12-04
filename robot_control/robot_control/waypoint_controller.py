@@ -8,14 +8,15 @@ from std_msgs.msg import Float32MultiArray
 
 
 # ---------- CALIBRATION:  ----------
-FORWARD_LEFT_COMMAND = 0.43
+FORWARD_LEFT_COMMAND = 0.40
 FORWARD_RIGHT_COMMAND = 0.40 #when speed grow command muust grow at the same time for same distance
-FORWARD_SPEED = 0.54       # m/s EG not exactly 
+FORWARD_SPEED = 0.55       # m/s EG not exactly        # m/s EG not exactly 
 
 TURN_COMMAND = 0.5        
-TURN_RATE = 3.8         # rad/s EG not exactly
+TURN_RATE = 3.62        # rad/s EG not exactly
 
 # --------------------------------------------
+
 
 
 def wrap(angle):
@@ -120,7 +121,10 @@ def main():
 
         #just for testing turn
         robot.turn(1.57) 
-        # robot.forward(1)
+        #robot.forward(0.20)
+        # robot.forward(0.25)
+        # robot.forward(0.25)
+        # robot.forward(0.25)
         return
         #####################
         # Physically start at the first point and its heading.

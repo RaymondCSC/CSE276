@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ubuntu/CSE276/build/robot_vision_camera/robot_vision_camera_node" "TARGETS" "robot_vision_camera_node" "DESTINATION" "lib/robot_vision_camera")

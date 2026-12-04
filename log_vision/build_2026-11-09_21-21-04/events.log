@@ -1,0 +1,440 @@
+[0.000000] (-) TimerEvent: {}
+[0.000376] (-) JobUnselected: {'identifier': 'robot_control'}
+[0.000429] (apriltag_ros) JobQueued: {'identifier': 'apriltag_ros', 'dependencies': OrderedDict()}
+[0.000734] (robot_vision_camera) JobQueued: {'identifier': 'robot_vision_camera', 'dependencies': OrderedDict()}
+[0.000767] (apriltag_ros) JobStarted: {'identifier': 'apriltag_ros'}
+[0.009855] (robot_vision_camera) JobStarted: {'identifier': 'robot_vision_camera'}
+[0.016156] (apriltag_ros) JobProgress: {'identifier': 'apriltag_ros', 'progress': 'cmake'}
+[0.016939] (apriltag_ros) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/CSE276/apriltag_ros', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/CSE276/install_vision/apriltag_ros'], 'cwd': '/home/ubuntu/CSE276/build_vision/apriltag_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '192.168.1.68 49964 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu/CSE276', 'TERM_PROGRAM_VERSION': '1.144.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-a5db494e-c4af-40f2-94a5-bf53e1ae0687.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'USB_CAMERA_PATH': '', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-40166ffd36.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/ubuntu/CSE276/build_vision/apriltag_ros', 'COPILOT_DEBUG_NONCE': '8c58a11317dc4431e947b5bd7b14adcc', 'SSH_CONNECTION': '192.168.1.68 49964 192.168.1.70 22', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.024160] (robot_vision_camera) JobProgress: {'identifier': 'robot_vision_camera', 'progress': 'cmake'}
+[0.025007] (robot_vision_camera) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/CSE276/robot_vision', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/CSE276/install_vision/robot_vision_camera'], 'cwd': '/home/ubuntu/CSE276/build_vision/robot_vision_camera', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '192.168.1.68 49964 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu/CSE276', 'TERM_PROGRAM_VERSION': '1.144.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-a5db494e-c4af-40f2-94a5-bf53e1ae0687.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'USB_CAMERA_PATH': '', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-40166ffd36.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/ubuntu/CSE276/build_vision/robot_vision_camera', 'COPILOT_DEBUG_NONCE': '8c58a11317dc4431e947b5bd7b14adcc', 'SSH_CONNECTION': '192.168.1.68 49964 192.168.1.70 22', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099761] (-) TimerEvent: {}
+[0.200329] (-) TimerEvent: {}
+[0.300760] (-) TimerEvent: {}
+[0.328745] (apriltag_ros) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.332087] (robot_vision_camera) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.401031] (-) TimerEvent: {}
+[0.502202] (-) TimerEvent: {}
+[0.574231] (robot_vision_camera) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.584904] (apriltag_ros) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.602439] (-) TimerEvent: {}
+[0.638946] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.653100] (apriltag_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.702685] (-) TimerEvent: {}
+[0.805675] (-) TimerEvent: {}
+[0.907150] (-) TimerEvent: {}
+[0.926910] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.935437] (apriltag_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.979382] (robot_vision_camera) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.981029] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.982412] (apriltag_ros) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.983715] (apriltag_ros) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.985294] (apriltag_ros) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.985721] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.003273] (apriltag_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.007305] (-) TimerEvent: {}
+[1.018542] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.107506] (-) TimerEvent: {}
+[1.208325] (-) TimerEvent: {}
+[1.277536] (apriltag_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.284992] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.308521] (-) TimerEvent: {}
+[1.334470] (robot_vision_camera) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.335940] (apriltag_ros) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.336756] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.337400] (robot_vision_camera) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.338181] (apriltag_ros) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.338885] (apriltag_ros) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.353555] (apriltag_ros) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.360822] (robot_vision_camera) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.408827] (-) TimerEvent: {}
+[1.510108] (-) TimerEvent: {}
+[1.610963] (-) TimerEvent: {}
+[1.678071] (robot_vision_camera) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.688099] (apriltag_ros) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.711301] (-) TimerEvent: {}
+[1.812514] (-) TimerEvent: {}
+[1.913783] (-) TimerEvent: {}
+[2.014741] (-) TimerEvent: {}
+[2.078187] (robot_vision_camera) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[2.114946] (-) TimerEvent: {}
+[2.165589] (robot_vision_camera) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.167168] (apriltag_ros) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.197289] (robot_vision_camera) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.198566] (apriltag_ros) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.215459] (-) TimerEvent: {}
+[2.235021] (apriltag_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.236564] (robot_vision_camera) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.276123] (robot_vision_camera) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.277491] (apriltag_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.315729] (-) TimerEvent: {}
+[2.416812] (-) TimerEvent: {}
+[2.436209] (apriltag_ros) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.437518] (robot_vision_camera) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.444745] (robot_vision_camera) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.446094] (apriltag_ros) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.517082] (-) TimerEvent: {}
+[2.619582] (-) TimerEvent: {}
+[2.694966] (apriltag_ros) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[2.695653] (robot_vision_camera) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[2.719795] (-) TimerEvent: {}
+[2.754548] (robot_vision_camera) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.756093] (apriltag_ros) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.800967] (apriltag_ros) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.803966] (robot_vision_camera) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.820085] (-) TimerEvent: {}
+[2.921262] (-) TimerEvent: {}
+[2.967540] (robot_vision_camera) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[2.968836] (apriltag_ros) StdoutLine: {'line': b'-- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)\n'}
+[3.021833] (-) TimerEvent: {}
+[3.042560] (apriltag_ros) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[3.100533] (robot_vision_camera) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.6.0") \n'}
+[3.102091] (robot_vision_camera) StdoutLine: {'line': b'-- OpenCV version: 4.6.0\n'}
+[3.106991] (robot_vision_camera) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") \n'}
+[3.108695] (robot_vision_camera) StdoutLine: {'line': b"-- Checking for module 'gstreamer-1.0>=1.4'\n"}
+[3.117190] (apriltag_ros) StdoutLine: {'line': b'-- Found apriltag_msgs: 2.0.2 (/opt/ros/jazzy/share/apriltag_msgs/cmake)\n'}
+[3.121990] (-) TimerEvent: {}
+[3.152064] (apriltag_ros) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.22 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[3.153631] (robot_vision_camera) StdoutLine: {'line': b'--   Found gstreamer-1.0, version 1.24.2\n'}
+[3.222229] (-) TimerEvent: {}
+[3.283377] (robot_vision_camera) StdoutLine: {'line': b"-- Checking for module 'gstreamer-app-1.0>=1.4'\n"}
+[3.322496] (-) TimerEvent: {}
+[3.328376] (apriltag_ros) StdoutLine: {'line': b'-- Found image_transport: 5.1.8 (/opt/ros/jazzy/share/image_transport/cmake)\n'}
+[3.336036] (robot_vision_camera) StdoutLine: {'line': b'--   Found gstreamer-app-1.0, version 1.24.2\n'}
+[3.357179] (apriltag_ros) StdoutLine: {'line': b'-- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)\n'}
+[3.392169] (apriltag_ros) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.422675] (-) TimerEvent: {}
+[3.495371] (robot_vision_camera) StdoutLine: {'line': b'-- GStreamer found: 1.24.2\n'}
+[3.521542] (robot_vision_camera) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[3.523149] (-) TimerEvent: {}
+[3.624125] (-) TimerEvent: {}
+[3.668661] (apriltag_ros) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.670644] (apriltag_ros) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.675041] (apriltag_ros) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.6.0") found components: core calib3d \n'}
+[3.697432] (apriltag_ros) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[3.724496] (-) TimerEvent: {}
+[3.824937] (-) TimerEvent: {}
+[3.826711] (robot_vision_camera) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.827008] (robot_vision_camera) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/ubuntu/CSE276/robot_vision/include\n'}
+[3.827127] (robot_vision_camera) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.828882] (robot_vision_camera) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.829135] (robot_vision_camera) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[3.831306] (robot_vision_camera) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.832993] (robot_vision_camera) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[3.835179] (robot_vision_camera) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.836049] (robot_vision_camera) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.837452] (robot_vision_camera) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.841498] (robot_vision_camera) StdoutLine: {'line': b'-- Configuring done (3.8s)\n'}
+[3.870242] (robot_vision_camera) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[3.876641] (robot_vision_camera) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/CSE276/build_vision/robot_vision_camera\n'}
+[3.896344] (robot_vision_camera) CommandEnded: {'returncode': 0}
+[3.899018] (robot_vision_camera) JobProgress: {'identifier': 'robot_vision_camera', 'progress': 'build'}
+[3.899122] (robot_vision_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/CSE276/build_vision/robot_vision_camera', '--', '-j8', '-l8'], 'cwd': '/home/ubuntu/CSE276/build_vision/robot_vision_camera', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '192.168.1.68 49964 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu/CSE276', 'TERM_PROGRAM_VERSION': '1.144.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-a5db494e-c4af-40f2-94a5-bf53e1ae0687.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'USB_CAMERA_PATH': '', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-40166ffd36.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/ubuntu/CSE276/build_vision/robot_vision_camera', 'COPILOT_DEBUG_NONCE': '8c58a11317dc4431e947b5bd7b14adcc', 'SSH_CONNECTION': '192.168.1.68 49964 192.168.1.70 22', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[3.925232] (-) TimerEvent: {}
+[3.963781] (apriltag_ros) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.965127] (apriltag_ros) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[3.965683] (apriltag_ros) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.967404] (apriltag_ros) StdoutLine: {'line': b'-- Configuring done (3.9s)\n'}
+[4.006246] (apriltag_ros) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[4.016015] (apriltag_ros) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/CSE276/build_vision/apriltag_ros\n'}
+[4.025350] (-) TimerEvent: {}
+[4.029679] (robot_vision_camera) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/robot_vision_camera_node.dir/src/robot_vision_camera.cpp.o\x1b[0m\n'}
+[4.043057] (apriltag_ros) CommandEnded: {'returncode': 0}
+[4.046691] (apriltag_ros) JobProgress: {'identifier': 'apriltag_ros', 'progress': 'build'}
+[4.047115] (apriltag_ros) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/CSE276/build_vision/apriltag_ros', '--', '-j8', '-l8'], 'cwd': '/home/ubuntu/CSE276/build_vision/apriltag_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '192.168.1.68 49964 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu/CSE276', 'TERM_PROGRAM_VERSION': '1.144.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-a5db494e-c4af-40f2-94a5-bf53e1ae0687.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'USB_CAMERA_PATH': '', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-40166ffd36.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/ubuntu/CSE276/build_vision/apriltag_ros', 'COPILOT_DEBUG_NONCE': '8c58a11317dc4431e947b5bd7b14adcc', 'SSH_CONNECTION': '192.168.1.68 49964 192.168.1.70 22', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[4.126314] (-) TimerEvent: {}
+[4.197104] (apriltag_ros) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/tags.dir/src/tag_functions.cpp.o\x1b[0m\n'}
+[4.226412] (-) TimerEvent: {}
+[4.245063] (apriltag_ros) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/conversion.dir/src/conversion.cpp.o\x1b[0m\n'}
+[4.252250] (apriltag_ros) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/apriltag_node.dir/rclcpp_components/node_main_apriltag_node.cpp.o\x1b[0m\n'}
+[4.326831] (-) TimerEvent: {}
+[4.428303] (-) TimerEvent: {}
+[4.530007] (-) TimerEvent: {}
+[4.631490] (-) TimerEvent: {}
+[4.733018] (-) TimerEvent: {}
+[4.833942] (-) TimerEvent: {}
+[4.835249] (apriltag_ros) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX static library libtags.a\x1b[0m\n'}
+[4.934097] (-) TimerEvent: {}
+[4.966331] (apriltag_ros) StdoutLine: {'line': b'[ 40%] Built target tags\n'}
+[5.034467] (-) TimerEvent: {}
+[5.135734] (-) TimerEvent: {}
+[5.237058] (-) TimerEvent: {}
+[5.338513] (-) TimerEvent: {}
+[5.439929] (-) TimerEvent: {}
+[5.541581] (-) TimerEvent: {}
+[5.642899] (-) TimerEvent: {}
+[5.744234] (-) TimerEvent: {}
+[5.845537] (-) TimerEvent: {}
+[5.946479] (-) TimerEvent: {}
+[6.047478] (-) TimerEvent: {}
+[6.148786] (-) TimerEvent: {}
+[6.250101] (-) TimerEvent: {}
+[6.351440] (-) TimerEvent: {}
+[6.452798] (-) TimerEvent: {}
+[6.554502] (-) TimerEvent: {}
+[6.656163] (-) TimerEvent: {}
+[6.757708] (-) TimerEvent: {}
+[6.859602] (-) TimerEvent: {}
+[6.961377] (-) TimerEvent: {}
+[7.062688] (-) TimerEvent: {}
+[7.164458] (-) TimerEvent: {}
+[7.266171] (-) TimerEvent: {}
+[7.367726] (-) TimerEvent: {}
+[7.469083] (-) TimerEvent: {}
+[7.570381] (-) TimerEvent: {}
+[7.672096] (-) TimerEvent: {}
+[7.773802] (-) TimerEvent: {}
+[7.875128] (-) TimerEvent: {}
+[7.976436] (-) TimerEvent: {}
+[8.077654] (-) TimerEvent: {}
+[8.179187] (-) TimerEvent: {}
+[8.214141] (apriltag_ros) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libconversion.a\x1b[0m\n'}
+[8.279422] (-) TimerEvent: {}
+[8.380257] (-) TimerEvent: {}
+[8.393501] (apriltag_ros) StdoutLine: {'line': b'[ 50%] Built target conversion\n'}
+[8.438767] (apriltag_ros) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/pose_estimation.dir/src/pose_estimation.cpp.o\x1b[0m\n'}
+[8.480904] (-) TimerEvent: {}
+[8.581688] (-) TimerEvent: {}
+[8.682668] (-) TimerEvent: {}
+[8.784014] (-) TimerEvent: {}
+[8.885373] (-) TimerEvent: {}
+[8.986658] (-) TimerEvent: {}
+[9.087813] (-) TimerEvent: {}
+[9.189339] (-) TimerEvent: {}
+[9.291136] (-) TimerEvent: {}
+[9.392435] (-) TimerEvent: {}
+[9.493753] (-) TimerEvent: {}
+[9.594961] (-) TimerEvent: {}
+[9.695749] (-) TimerEvent: {}
+[9.797093] (-) TimerEvent: {}
+[9.898435] (-) TimerEvent: {}
+[9.999572] (-) TimerEvent: {}
+[10.101244] (-) TimerEvent: {}
+[10.158054] (apriltag_ros) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable apriltag_node\x1b[0m\n'}
+[10.201647] (-) TimerEvent: {}
+[10.302966] (-) TimerEvent: {}
+[10.404287] (-) TimerEvent: {}
+[10.505629] (-) TimerEvent: {}
+[10.534823] (apriltag_ros) StdoutLine: {'line': b'[ 70%] Built target apriltag_node\n'}
+[10.606226] (-) TimerEvent: {}
+[10.707341] (-) TimerEvent: {}
+[10.808476] (-) TimerEvent: {}
+[10.909690] (-) TimerEvent: {}
+[11.011146] (-) TimerEvent: {}
+[11.112587] (-) TimerEvent: {}
+[11.213832] (-) TimerEvent: {}
+[11.315314] (-) TimerEvent: {}
+[11.416510] (-) TimerEvent: {}
+[11.518069] (-) TimerEvent: {}
+[11.619715] (-) TimerEvent: {}
+[11.721396] (-) TimerEvent: {}
+[11.822624] (-) TimerEvent: {}
+[11.913053] (apriltag_ros) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX static library libpose_estimation.a\x1b[0m\n'}
+[11.922826] (-) TimerEvent: {}
+[12.023615] (-) TimerEvent: {}
+[12.045684] (apriltag_ros) StdoutLine: {'line': b'[ 80%] Built target pose_estimation\n'}
+[12.114042] (apriltag_ros) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/AprilTagNode.dir/src/AprilTagNode.cpp.o\x1b[0m\n'}
+[12.124037] (-) TimerEvent: {}
+[12.225512] (-) TimerEvent: {}
+[12.327098] (-) TimerEvent: {}
+[12.428522] (-) TimerEvent: {}
+[12.530051] (-) TimerEvent: {}
+[12.631694] (-) TimerEvent: {}
+[12.732780] (-) TimerEvent: {}
+[12.834061] (-) TimerEvent: {}
+[12.935579] (-) TimerEvent: {}
+[13.036809] (-) TimerEvent: {}
+[13.138453] (-) TimerEvent: {}
+[13.240217] (-) TimerEvent: {}
+[13.341930] (-) TimerEvent: {}
+[13.443516] (-) TimerEvent: {}
+[13.545271] (-) TimerEvent: {}
+[13.646596] (-) TimerEvent: {}
+[13.748086] (-) TimerEvent: {}
+[13.849297] (-) TimerEvent: {}
+[13.949684] (-) TimerEvent: {}
+[14.050104] (-) TimerEvent: {}
+[14.150730] (-) TimerEvent: {}
+[14.251353] (-) TimerEvent: {}
+[14.351994] (-) TimerEvent: {}
+[14.452895] (-) TimerEvent: {}
+[14.553326] (-) TimerEvent: {}
+[14.653719] (-) TimerEvent: {}
+[14.754418] (-) TimerEvent: {}
+[14.854872] (-) TimerEvent: {}
+[14.955531] (-) TimerEvent: {}
+[15.056241] (-) TimerEvent: {}
+[15.156950] (-) TimerEvent: {}
+[15.257605] (-) TimerEvent: {}
+[15.358341] (-) TimerEvent: {}
+[15.458758] (-) TimerEvent: {}
+[15.559184] (-) TimerEvent: {}
+[15.659798] (-) TimerEvent: {}
+[15.760211] (-) TimerEvent: {}
+[15.860602] (-) TimerEvent: {}
+[15.961011] (-) TimerEvent: {}
+[16.061706] (-) TimerEvent: {}
+[16.162144] (-) TimerEvent: {}
+[16.262552] (-) TimerEvent: {}
+[16.362954] (-) TimerEvent: {}
+[16.463346] (-) TimerEvent: {}
+[16.563973] (-) TimerEvent: {}
+[16.664574] (-) TimerEvent: {}
+[16.765219] (-) TimerEvent: {}
+[16.865948] (-) TimerEvent: {}
+[16.966938] (-) TimerEvent: {}
+[17.068063] (-) TimerEvent: {}
+[17.169048] (-) TimerEvent: {}
+[17.270475] (-) TimerEvent: {}
+[17.371648] (-) TimerEvent: {}
+[17.473159] (-) TimerEvent: {}
+[17.484616] (robot_vision_camera) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable robot_vision_camera_node\x1b[0m\n'}
+[17.573409] (-) TimerEvent: {}
+[17.674756] (-) TimerEvent: {}
+[17.776429] (-) TimerEvent: {}
+[17.878817] (-) TimerEvent: {}
+[17.980736] (-) TimerEvent: {}
+[18.082458] (-) TimerEvent: {}
+[18.183103] (-) TimerEvent: {}
+[18.283990] (-) TimerEvent: {}
+[18.385080] (-) TimerEvent: {}
+[18.486586] (-) TimerEvent: {}
+[18.587774] (-) TimerEvent: {}
+[18.689025] (-) TimerEvent: {}
+[18.790395] (-) TimerEvent: {}
+[18.891706] (-) TimerEvent: {}
+[18.984231] (robot_vision_camera) StdoutLine: {'line': b'[100%] Built target robot_vision_camera_node\n'}
+[18.992296] (-) TimerEvent: {}
+[19.028362] (robot_vision_camera) CommandEnded: {'returncode': 0}
+[19.030245] (robot_vision_camera) JobProgress: {'identifier': 'robot_vision_camera', 'progress': 'install'}
+[19.063229] (robot_vision_camera) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/CSE276/build_vision/robot_vision_camera'], 'cwd': '/home/ubuntu/CSE276/build_vision/robot_vision_camera', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '192.168.1.68 49964 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu/CSE276', 'TERM_PROGRAM_VERSION': '1.144.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-a5db494e-c4af-40f2-94a5-bf53e1ae0687.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'USB_CAMERA_PATH': '', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-40166ffd36.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/ubuntu/CSE276/build_vision/robot_vision_camera', 'COPILOT_DEBUG_NONCE': '8c58a11317dc4431e947b5bd7b14adcc', 'SSH_CONNECTION': '192.168.1.68 49964 192.168.1.70 22', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[19.092739] (robot_vision_camera) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[19.093494] (-) TimerEvent: {}
+[19.093964] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/robot_vision_camera/robot_vision_camera_node\n'}
+[19.096105] (robot_vision_camera) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/robot_vision_camera/robot_vision_camera_node" to ""\n'}
+[19.096580] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/include/\n'}
+[19.096717] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/include//robot_vision_camera\n'}
+[19.096835] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/include//robot_vision_camera/robot_vision_camera.h\n'}
+[19.096980] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/launch/\n'}
+[19.097086] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/launch//robot_vision_camera.launch.py\n'}
+[19.097398] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/config/\n'}
+[19.097635] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/config//camera_parameter.yaml.bak\n'}
+[19.097885] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/config//camera_parameter.yaml\n'}
+[19.098139] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/ament_index/resource_index/package_run_dependencies/robot_vision_camera\n'}
+[19.098344] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/ament_index/resource_index/parent_prefix_path/robot_vision_camera\n'}
+[19.098689] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/ament_prefix_path.sh\n'}
+[19.099211] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/ament_prefix_path.dsv\n'}
+[19.099363] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/path.sh\n'}
+[19.099573] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/path.dsv\n'}
+[19.099794] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.bash\n'}
+[19.100052] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.sh\n'}
+[19.100281] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.zsh\n'}
+[19.100490] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.dsv\n'}
+[19.100585] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.dsv\n'}
+[19.100969] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/ament_index/resource_index/packages/robot_vision_camera\n'}
+[19.101237] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/cmake/robot_vision_cameraConfig.cmake\n'}
+[19.101338] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/cmake/robot_vision_cameraConfig-version.cmake\n'}
+[19.102064] (robot_vision_camera) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.xml\n'}
+[19.106686] (robot_vision_camera) CommandEnded: {'returncode': 0}
+[19.194664] (-) TimerEvent: {}
+[19.217532] (robot_vision_camera) JobEnded: {'identifier': 'robot_vision_camera', 'rc': 0}
+[19.295367] (-) TimerEvent: {}
+[19.396729] (-) TimerEvent: {}
+[19.497564] (-) TimerEvent: {}
+[19.599015] (-) TimerEvent: {}
+[19.700436] (-) TimerEvent: {}
+[19.801907] (-) TimerEvent: {}
+[19.903100] (-) TimerEvent: {}
+[20.003650] (-) TimerEvent: {}
+[20.104289] (-) TimerEvent: {}
+[20.204861] (-) TimerEvent: {}
+[20.305422] (-) TimerEvent: {}
+[20.406085] (-) TimerEvent: {}
+[20.506633] (-) TimerEvent: {}
+[20.607182] (-) TimerEvent: {}
+[20.707563] (-) TimerEvent: {}
+[20.808177] (-) TimerEvent: {}
+[20.908836] (-) TimerEvent: {}
+[21.009534] (-) TimerEvent: {}
+[21.110333] (-) TimerEvent: {}
+[21.210904] (-) TimerEvent: {}
+[21.311574] (-) TimerEvent: {}
+[21.412458] (-) TimerEvent: {}
+[21.513264] (-) TimerEvent: {}
+[21.613637] (-) TimerEvent: {}
+[21.714271] (-) TimerEvent: {}
+[21.814634] (-) TimerEvent: {}
+[21.915263] (-) TimerEvent: {}
+[22.015869] (-) TimerEvent: {}
+[22.116437] (-) TimerEvent: {}
+[22.217146] (-) TimerEvent: {}
+[22.317869] (-) TimerEvent: {}
+[22.418483] (-) TimerEvent: {}
+[22.519209] (-) TimerEvent: {}
+[22.619907] (-) TimerEvent: {}
+[22.720562] (-) TimerEvent: {}
+[22.821197] (-) TimerEvent: {}
+[22.921557] (-) TimerEvent: {}
+[23.022227] (-) TimerEvent: {}
+[23.122595] (-) TimerEvent: {}
+[23.222950] (-) TimerEvent: {}
+[23.323310] (-) TimerEvent: {}
+[23.423923] (-) TimerEvent: {}
+[23.524281] (-) TimerEvent: {}
+[23.625198] (-) TimerEvent: {}
+[23.726296] (-) TimerEvent: {}
+[23.827821] (-) TimerEvent: {}
+[23.929240] (-) TimerEvent: {}
+[24.030378] (-) TimerEvent: {}
+[24.131445] (-) TimerEvent: {}
+[24.232321] (-) TimerEvent: {}
+[24.333390] (-) TimerEvent: {}
+[24.434422] (-) TimerEvent: {}
+[24.535026] (-) TimerEvent: {}
+[24.635603] (-) TimerEvent: {}
+[24.736615] (-) TimerEvent: {}
+[24.754725] (apriltag_ros) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libAprilTagNode.so\x1b[0m\n'}
+[24.836983] (-) TimerEvent: {}
+[24.938245] (-) TimerEvent: {}
+[25.040175] (-) TimerEvent: {}
+[25.141576] (-) TimerEvent: {}
+[25.243438] (-) TimerEvent: {}
+[25.344837] (-) TimerEvent: {}
+[25.445966] (-) TimerEvent: {}
+[25.547148] (-) TimerEvent: {}
+[25.559059] (apriltag_ros) StdoutLine: {'line': b'[100%] Built target AprilTagNode\n'}
+[25.583512] (apriltag_ros) CommandEnded: {'returncode': 0}
+[25.586908] (apriltag_ros) JobProgress: {'identifier': 'apriltag_ros', 'progress': 'install'}
+[25.592152] (apriltag_ros) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/CSE276/build_vision/apriltag_ros'], 'cwd': '/home/ubuntu/CSE276/build_vision/apriltag_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '192.168.1.68 49964 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu/CSE276', 'TERM_PROGRAM_VERSION': '1.144.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-a5db494e-c4af-40f2-94a5-bf53e1ae0687.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'USB_CAMERA_PATH': '', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/.vscode-server/bin/261c84cb1eddf11235f9e2c921425e9663fbe556/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-40166ffd36.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/ubuntu/CSE276/build_vision/apriltag_ros', 'COPILOT_DEBUG_NONCE': '8c58a11317dc4431e947b5bd7b14adcc', 'SSH_CONNECTION': '192.168.1.68 49964 192.168.1.70 22', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[25.607599] (apriltag_ros) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[25.609040] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/lib/apriltag_ros/apriltag_node\n'}
+[25.610916] (apriltag_ros) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/CSE276/install_vision/apriltag_ros/lib/apriltag_ros/apriltag_node" to ""\n'}
+[25.611488] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/library_path.sh\n'}
+[25.611914] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/library_path.dsv\n'}
+[25.612703] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/lib/libAprilTagNode.so\n'}
+[25.614395] (apriltag_ros) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/CSE276/install_vision/apriltag_ros/lib/libAprilTagNode.so" to ""\n'}
+[25.616070] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cfg\n'}
+[25.618265] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cfg/tags_36h11.yaml\n'}
+[25.620474] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/launch\n'}
+[25.623043] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/launch/apriltag_launch.py\n'}
+[25.625626] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/launch/camera_36h11.launch.yml\n'}
+[25.627709] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/package_run_dependencies/apriltag_ros\n'}
+[25.630231] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/parent_prefix_path/apriltag_ros\n'}
+[25.630753] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/ament_prefix_path.sh\n'}
+[25.631691] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/ament_prefix_path.dsv\n'}
+[25.632699] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/path.sh\n'}
+[25.633746] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/path.dsv\n'}
+[25.640654] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.bash\n'}
+[25.642597] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.sh\n'}
+[25.645512] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.zsh\n'}
+[25.646300] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.dsv\n'}
+[25.649595] (-) TimerEvent: {}
+[25.651147] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/package.dsv\n'}
+[25.652077] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/packages/apriltag_ros\n'}
+[25.653121] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/rclcpp_components/apriltag_ros\n'}
+[25.654942] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cmake/apriltag_rosConfig.cmake\n'}
+[25.657037] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cmake/apriltag_rosConfig-version.cmake\n'}
+[25.659208] (apriltag_ros) StdoutLine: {'line': b'-- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/package.xml\n'}
+[25.659625] (apriltag_ros) CommandEnded: {'returncode': 0}
+[25.736099] (apriltag_ros) JobEnded: {'identifier': 'apriltag_ros', 'rc': 0}
+[25.740747] (-) EventReactorShutdown: {}

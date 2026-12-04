@@ -1,0 +1,10 @@
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/uninstall.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/robot_vision_camera_uninstall.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/robot_vision_camera_node.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/test.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/edit_cache.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/list_install_components.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/install.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/install/local.dir
+/home/ubuntu/CSE276/build_vision/robot_vision_camera/CMakeFiles/install/strip.dir

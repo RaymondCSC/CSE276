@@ -1,0 +1,156 @@
+[0.290s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'robot_vision_camera', '--build-base', 'build_vision', '--install-base', 'install_vision']
+[0.290s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='/home/ubuntu/CSE276/build_vision', install_base='/home/ubuntu/CSE276/install_vision', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['robot_vision_camera'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffa7e16c00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffa7e16210>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffa7e16210>>)
+[0.417s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.417s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.417s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.417s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.417s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.417s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.417s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ubuntu/CSE276'
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.417s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extension 'ignore'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extension 'ignore_ament_install'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extensions ['colcon_pkg']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extension 'colcon_pkg'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extensions ['colcon_meta']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extension 'colcon_meta'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extensions ['ros']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(apriltag_ros) by extension 'ros'
+[0.489s] DEBUG:colcon.colcon_core.package_identification:Package 'apriltag_ros' with type 'ros.ament_cmake' and name 'apriltag_ros'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(build_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(build_vision) by extension 'ignore'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(build_vision) ignored
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(install_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(install_vision) by extension 'ignore'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(install_vision) ignored
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(log_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(log_vision) by extension 'ignore'
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(log_vision) ignored
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extensions ['ignore', 'ignore_ament_install']
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extension 'ignore'
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extension 'ignore_ament_install'
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extensions ['colcon_pkg']
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extension 'colcon_pkg'
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extensions ['colcon_meta']
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extension 'colcon_meta'
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extensions ['ros']
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(robot_control) by extension 'ros'
+[0.493s] DEBUG:colcon.colcon_core.package_identification:Package 'robot_control' with type 'ros.ament_python' and name 'robot_control'
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extension 'ignore'
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extension 'ignore_ament_install'
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extensions ['colcon_pkg']
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extension 'colcon_pkg'
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extensions ['colcon_meta']
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extension 'colcon_meta'
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extensions ['ros']
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(robot_vision) by extension 'ros'
+[0.496s] DEBUG:colcon.colcon_core.package_identification:Package 'robot_vision' with type 'ros.ament_cmake' and name 'robot_vision_camera'
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.533s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'apriltag_ros' in 'apriltag_ros'
+[0.533s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_control' in 'robot_control'
+[0.534s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.534s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.538s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/ubuntu/CSE276/install_vision
+[0.539s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/ubuntu/CSE276/install
+[0.542s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 444 installed packages in /opt/ros/jazzy
+[0.545s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'cmake_args' from command line to 'None'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'cmake_target' from command line to 'None'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'cmake_clean_cache' from command line to 'False'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'cmake_clean_first' from command line to 'False'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'cmake_force_configure' from command line to 'False'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'ament_cmake_args' from command line to 'None'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'catkin_cmake_args' from command line to 'None'
+[0.635s] Level 5:colcon.colcon_core.verb:set package 'robot_vision_camera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.635s] DEBUG:colcon.colcon_core.verb:Building package 'robot_vision_camera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/CSE276/build_vision/robot_vision_camera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/CSE276/install_vision/robot_vision_camera', 'merge_install': False, 'path': '/home/ubuntu/CSE276/robot_vision', 'symlink_install': False, 'test_result_base': None}
+[0.636s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.637s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.637s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/CSE276/robot_vision' with build type 'ament_cmake'
+[0.638s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/CSE276/robot_vision'
+[0.647s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.648s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.648s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.668s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/CSE276/build_vision/robot_vision_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/CSE276/build_vision/robot_vision_camera -- -j8 -l8
+[0.974s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/CSE276/build_vision/robot_vision_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/CSE276/build_vision/robot_vision_camera -- -j8 -l8
+[1.006s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/CSE276/build_vision/robot_vision_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/CSE276/build_vision/robot_vision_camera
+[1.032s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_vision_camera)
+[1.084s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/CSE276/build_vision/robot_vision_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/CSE276/build_vision/robot_vision_camera
+[1.088s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera' for CMake module files
+[1.095s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera' for CMake config files
+[1.097s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_vision_camera', 'cmake_prefix_path')
+[1.098s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/hook/cmake_prefix_path.ps1'
+[1.104s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/hook/cmake_prefix_path.dsv'
+[1.109s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/hook/cmake_prefix_path.sh'
+[1.116s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib'
+[1.118s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/bin'
+[1.118s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/pkgconfig/robot_vision_camera.pc'
+[1.121s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/python3.12/site-packages'
+[1.124s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/bin'
+[1.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.ps1'
+[1.134s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.dsv'
+[1.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.sh'
+[1.143s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.bash'
+[1.148s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.zsh'
+[1.153s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/colcon-core/packages/robot_vision_camera)
+[1.157s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_vision_camera)
+[1.158s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera' for CMake module files
+[1.162s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera' for CMake config files
+[1.163s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_vision_camera', 'cmake_prefix_path')
+[1.164s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/hook/cmake_prefix_path.ps1'
+[1.166s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/hook/cmake_prefix_path.dsv'
+[1.167s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/hook/cmake_prefix_path.sh'
+[1.170s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib'
+[1.170s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/bin'
+[1.170s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/pkgconfig/robot_vision_camera.pc'
+[1.172s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/python3.12/site-packages'
+[1.174s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/CSE276/install_vision/robot_vision_camera/bin'
+[1.175s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.ps1'
+[1.178s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.dsv'
+[1.180s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.sh'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.bash'
+[1.183s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.zsh'
+[1.185s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/CSE276/install_vision/robot_vision_camera/share/colcon-core/packages/robot_vision_camera)
+[1.186s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.188s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.189s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.189s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.192s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.193s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/CSE276/install_vision/local_setup.ps1'
+[1.197s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/CSE276/install_vision/_local_setup_util_ps1.py'
+[1.204s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/CSE276/install_vision/setup.ps1'
+[1.210s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/CSE276/install_vision/local_setup.sh'
+[1.213s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/CSE276/install_vision/_local_setup_util_sh.py'
+[1.216s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/CSE276/install_vision/setup.sh'
+[1.222s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/CSE276/install_vision/local_setup.bash'
+[1.224s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/CSE276/install_vision/setup.bash'
+[1.229s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/CSE276/install_vision/local_setup.zsh'
+[1.232s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/CSE276/install_vision/setup.zsh'

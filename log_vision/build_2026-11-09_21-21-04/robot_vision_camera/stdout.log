@@ -1,0 +1,76 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found OpenCV: /usr (found version "4.6.0") 
+-- OpenCV version: 4.6.0
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+-- Checking for module 'gstreamer-1.0>=1.4'
+--   Found gstreamer-1.0, version 1.24.2
+-- Checking for module 'gstreamer-app-1.0>=1.4'
+--   Found gstreamer-app-1.0, version 1.24.2
+-- GStreamer found: 1.24.2
+-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/ubuntu/CSE276/robot_vision/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (3.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ubuntu/CSE276/build_vision/robot_vision_camera
+[ 50%] [32mBuilding CXX object CMakeFiles/robot_vision_camera_node.dir/src/robot_vision_camera.cpp.o[0m
+[100%] [32m[1mLinking CXX executable robot_vision_camera_node[0m
+[100%] Built target robot_vision_camera_node
+-- Install configuration: ""
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/robot_vision_camera/robot_vision_camera_node
+-- Set non-toolchain portion of runtime path of "/home/ubuntu/CSE276/install_vision/robot_vision_camera/lib/robot_vision_camera/robot_vision_camera_node" to ""
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/include/
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/include//robot_vision_camera
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/include//robot_vision_camera/robot_vision_camera.h
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/launch/
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/launch//robot_vision_camera.launch.py
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/config/
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/config//camera_parameter.yaml.bak
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/config//camera_parameter.yaml
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/ament_index/resource_index/package_run_dependencies/robot_vision_camera
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/ament_index/resource_index/parent_prefix_path/robot_vision_camera
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/ament_prefix_path.sh
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/ament_prefix_path.dsv
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/path.sh
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/environment/path.dsv
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.bash
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.sh
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.zsh
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/local_setup.dsv
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.dsv
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/ament_index/resource_index/packages/robot_vision_camera
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/cmake/robot_vision_cameraConfig.cmake
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/cmake/robot_vision_cameraConfig-version.cmake
+-- Installing: /home/ubuntu/CSE276/install_vision/robot_vision_camera/share/robot_vision_camera/package.xml

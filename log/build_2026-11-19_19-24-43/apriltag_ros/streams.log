@@ -1,0 +1,35 @@
+[0.022s] Invoking command in '/home/ubuntu/CSE276/build_vision/apriltag_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/CSE276/build_vision/apriltag_ros -- -j8 -l8
+[0.320s] [ 20%] Built target tags
+[0.334s] [ 40%] Built target conversion
+[0.375s] [ 60%] Built target apriltag_node
+[0.397s] [ 80%] Built target pose_estimation
+[0.482s] [100%] Built target AprilTagNode
+[0.514s] Invoked command in '/home/ubuntu/CSE276/build_vision/apriltag_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/CSE276/build_vision/apriltag_ros -- -j8 -l8
+[0.539s] Invoking command in '/home/ubuntu/CSE276/build_vision/apriltag_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/CSE276/build_vision/apriltag_ros
+[0.554s] -- Install configuration: ""
+[0.555s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/lib/apriltag_ros/apriltag_node
+[0.556s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/library_path.sh
+[0.557s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/library_path.dsv
+[0.559s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/lib/libAprilTagNode.so
+[0.560s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cfg
+[0.562s] -- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cfg/tags_36h11.yaml
+[0.563s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/launch
+[0.565s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/launch/apriltag_launch.py
+[0.566s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/launch/camera_36h11.launch.yml
+[0.567s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/package_run_dependencies/apriltag_ros
+[0.569s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/parent_prefix_path/apriltag_ros
+[0.570s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/ament_prefix_path.sh
+[0.570s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/ament_prefix_path.dsv
+[0.572s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/path.sh
+[0.574s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/environment/path.dsv
+[0.574s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.bash
+[0.576s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.sh
+[0.577s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.zsh
+[0.578s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/local_setup.dsv
+[0.579s] -- Installing: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/package.dsv
+[0.581s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/packages/apriltag_ros
+[0.582s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/ament_index/resource_index/rclcpp_components/apriltag_ros
+[0.583s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cmake/apriltag_rosConfig.cmake
+[0.584s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/cmake/apriltag_rosConfig-version.cmake
+[0.584s] -- Up-to-date: /home/ubuntu/CSE276/install_vision/apriltag_ros/share/apriltag_ros/package.xml
+[0.585s] Invoked command in '/home/ubuntu/CSE276/build_vision/apriltag_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/CSE276/build_vision/apriltag_ros
