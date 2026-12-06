@@ -50,8 +50,6 @@ def draw(sweep, samples=(), output=Path("hw5_coverage.png")):
     planned = coverage_mask(zip(route, route[1:]), sweep.guaranteed_radius_m / FT)
     show_track = bool(samples)
     if show_track:
-        # Each row labels the drive ending at that fix. Approach and recovery
-        # drives remain visible in the track but do not count as sweep coverage.
         segments = [(a[:2], b[:2]) for a, b in zip(samples, samples[1:])
                     if b[2] in ("sweep", "shift")]
         estimated = coverage_mask(segments, sweep.diameter_m / (2 * FT))

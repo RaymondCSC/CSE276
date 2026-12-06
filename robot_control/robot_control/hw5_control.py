@@ -18,7 +18,7 @@ from tf2_msgs.msg import TFMessage
 
 from hw5_plan import ARENA_FT, DRIFT_LIMIT_M, FT, TAGS, plan
 
-# HW4 motor and camera calibration.
+#Calibration parameters
 FORWARD_LEFT_COMMAND = 0.40
 FORWARD_RIGHT_COMMAND = 0.40
 FORWARD_SPEED = 0.555  # m/s
@@ -373,7 +373,6 @@ def save_run_plot(sweep):
 def main():
     sweep = plan()
 
-    # Let Python handle Ctrl+C so stop commands can go out before ROS shuts down.
     rclpy.init(args=[], signal_handler_options=SignalHandlerOptions.SIGTERM)
     robot = Robot()
     track_started = False
